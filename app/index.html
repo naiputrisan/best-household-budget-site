@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth Ledger — Household Budget for the Alvarez Family</title>
+<meta name="description" content="Hearth Ledger is a working household budget site: track income and spending, plan each category, and see where the month's money went. Runs entirely offline.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<a class="skip" href="#view">Skip to content</a>
+<header class="topbar">
+  <a class="brand" href="#/">Hearth <em>Ledger</em></a>
+  <nav aria-label="Sections">
+    <a href="#/" data-route="">Dashboard</a>
+    <a href="#/transactions" data-route="transactions">Transactions</a>
+    <a href="#/budget" data-route="budget">Budget</a>
+    <a href="#/insights" data-route="insights">Insights</a>
+  </nav>
+  <span class="tagline">The Alvarez household · November 2026</span>
+</header>
+<main id="view" aria-live="polite"></main>
+<footer>
+  <p>Hearth Ledger keeps one household's budget: real figures, updated as money moves. Your entries are stored only in this browser, on this device — nothing leaves it, and the site makes no network requests. Built for the make.fun “Make the best household budget site” bounty.</p>
+</footer>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
